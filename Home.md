@@ -1,2 +1,2 @@
-#Welcome to the AbpCinotamZero-SmartAdmin wiki!
+#Welcome to the AbpCinotamZero wiki!
 ##Soon!
